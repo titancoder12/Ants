@@ -1,0 +1,13 @@
+numpy
+pygame
+torch
+pyserial
+gymnasium
+pettingzoo
+stable-baselines3
+supersuit
+ray[rllib]
+pydantic
+matplotlib
+bless
+bleak
